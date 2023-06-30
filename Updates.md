@@ -4,6 +4,19 @@ Here you will find all infromation about major, minor and patch changes for Enig
 ## Update v0.0.3 - Pre Alpha
 ### Major changes:
 
+* Added system that allows to extract information form key
+
+### Minor changes:
+
+* Few tweeks that made package a bit quicker
+
+> _This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+
+***
+
+## Update v0.0.3 - Pre Alpha
+### Major changes:
+
 * Added system that cheks if the args for encryption and decryption were provided
 * Added new functionality:
 
