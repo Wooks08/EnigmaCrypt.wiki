@@ -11,7 +11,7 @@ decryption = enigmacrypt.Decryption()
 
 ***
 
-2. Get encrypted string and key (key is crucial for decryption)
+2. Get encrypted string and key (key is crucial for decryption) and put it into edcrypt function:
 ```python
 decrypted_text = decryption.decrypt(message, key)
 ```
