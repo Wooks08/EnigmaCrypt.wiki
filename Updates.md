@@ -1,10 +1,27 @@
 # Change log
 Here you will find all infromation about major, minor and patch changes for EnigmaCrypt package.
 
+## Update v0.0.3 - Pre Alpha
+### Major changes:
+
+* Added system that cheks if the args for encryption and decryption were provided
+* Added new functionality:
+
+  * Allows user basic key valodation
+
+### Minor Changes:
+* Added basic key validation to decrypt function
+
+> _This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+
+***
+
 ## Update v0.0.2 - Pre Alpha
+### Major changes:
+
 * Fixed bug which didn't allow to properly import package
 
-_This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+> _This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
 
 ***
 
@@ -13,4 +30,4 @@ _This is still Pre Alpha, there possibly will be many bugs. Please report all of
 * Major functionality of encryption and decryption
 * Major bug fixes
 
-_This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+> _This is still Pre Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
