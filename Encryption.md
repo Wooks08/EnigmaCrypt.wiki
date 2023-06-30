@@ -19,8 +19,6 @@ encryption = enigmacrypt.Encryption()
 3. use instance to encrypt the string. Encrypt method returns list of two items (encrypted_text and key).
 ```python
 encrypted_text, key = encryption.encrypt("EnigmaCrypt is awsome!")
-print(f"Encrypted text: {encrypted_text}")
-print(f"Key: {key}")
 ```
 
 ## Example
