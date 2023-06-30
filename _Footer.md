@@ -1,0 +1,1 @@
+_EnigmaCrypt is not a professional tool for security, so it's recomended, not to use it as the only way of encrypting data (although it's quite effective)_
