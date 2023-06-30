@@ -16,10 +16,11 @@ encryption = enigmacrypt.Encryption()
 
 ***
 
-3. After that you're ready to **ENCRYPT**!
-Just use instance to encrypt any string.
+3. use instance to encrypt the string. Encrypt method returns list of two items (encrypted_text and key).
 ```python
-encryption.encrypt("EnigmaCrypt is awsome!")
+encrypted_text, key = encryption.encrypt("EnigmaCrypt is awsome!")
+print(f"Encrypted text: {encrypted_text}")
+print(f"Key: {key}")
 ```
 
 ## Example
@@ -27,7 +28,10 @@ encryption.encrypt("EnigmaCrypt is awsome!")
 import enigmacrypt
 
 encryption = enigmacrypt.Encryption()
-encryption.encrypt("Super secret message!")
+encrypted_text, key = encryption.encrypt("Super secret message!")
+
+print(f"Encrypted text: {encrypted_text}")
+print(f"Key: {key}")
 ```
 
 _Keep in mind that EnigmaCrypt encrypt message with uppercas and lowercase (numbers too, but only if they apear in base string) no matter if the letter which it represents in basic string is lowercase or uppercase, but after decryption it will reveal message with appropriate case_
