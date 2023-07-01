@@ -1,7 +1,18 @@
 # Change log
 Here you will find all infromation about major, minor and patch changes for EnigmaCrypt package.
 
-## Update v0.0.3 - Pre Alpha
+## Update v0.0.5 - Alpha
+### Major changes:
+
+* Finally in Alpha (please report every, even little bug, in the issues tab)
+
+### Minor changes:
+
+* Few tweeks and code reorganisation, possible major issue fix which doesn't allow users to use package
+
+***
+
+## Update v0.0.4 - Pre Alpha
 ### Major changes:
 
 * Added system that allows to extract information form key
