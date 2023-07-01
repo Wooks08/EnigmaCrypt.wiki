@@ -10,6 +10,8 @@ Here you will find all infromation about major, minor and patch changes for Enig
 
 * Few tweeks and code reorganisation, possible major issue fix which doesn't allow users to use package
 
+> _This is still Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+
 ***
 
 ## Update v0.0.4 - Pre Alpha
