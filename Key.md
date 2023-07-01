@@ -2,6 +2,8 @@
 Here you will find information about all functionalities that refers to Keys
 
 ## Validation
+Checks if given key is valid.
+
 ### Tutorial
 1. Import module EnigmaCrypt and create it instace
 ```python
@@ -17,7 +19,7 @@ valid = keyholder.validate(key)
 
 3. Your validation is completed!
 
-### Exaple:
+### Exaple
 ```python
 import enigmacrypt
 
@@ -32,3 +34,7 @@ print(valid)
 True
 ```
 
+## Extract information
+Extract crucial information from provided key.
+
+## Tutorial
