@@ -1,16 +1,23 @@
 # Change log
 Here you will find all infromation about major, minor and patch changes for EnigmaCrypt package.
 
-## Update v0.0.5 - Alpha
+## Update v0.0.6 - Alpha
 ### Major changes:
 
 * Finally in Alpha (please report every, even little bug, in the issues tab)
+* Previusly (because of mistake) the package was named app, but it has been fixed, so now you can follow up with tutorial
 
 ### Minor changes:
 
-* Few tweeks and code reorganisation, possible major issue fix which doesn't allow users to use package
+* Few tweeks and code reorganisation
 
 > _This is still Alpha, there possibly will be many bugs. Please report all of them in Issues tab_
+
+***
+
+## Update v0.0.5 - Pre Alpha
+Please just don't ask where it is, it's complicated...
+
 
 ***
 
