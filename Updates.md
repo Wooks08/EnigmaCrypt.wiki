@@ -1,10 +1,19 @@
 # Change log
 Here you will find all information about major, minor and patch changes for the EnigmaCrypt package.
 
+## Update v0.0.8 - Alpha
+### Major changes:
+
+* Added ability to encode and decode files.
+
+> _This is still Alpha, there possibly will be many bugs. Please report all of them in the Issues tab_
+
+***
+
 ## Update v0.0.7 - Alpha
 ### Major changes:
 
-*Final fix to issue described bellow
+* Final fix to issue described bellow
 
 > _This is still Alpha, there possibly will be many bugs. Please report all of them in the Issues tab_
 
